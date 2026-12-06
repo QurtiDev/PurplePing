@@ -10,9 +10,9 @@ public class Commands {
     private static String pingToggleCommand;
 
     // Ping modifier states
-    private static long outgoingDelayMs = 0;  // Delay for packets being sent
-    private static long incomingDelayMs = 0;  // Delay for packets being received
-    private static boolean pingmodifierEnabled = false;
+    private static volatile long outgoingDelayMs = 0;  // Delay for packets being sent
+    private static volatile long incomingDelayMs = 0;  // Delay for packets being received
+    private static volatile boolean pingmodifierEnabled = false;
 
     static {
         // Direct assignment
