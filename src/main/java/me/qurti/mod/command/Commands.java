@@ -1,4 +1,3 @@
-
 package me.qurti.mod.command;
 import me.main.MainClass;
 import me.qurti.mod.util.ChatUtil;
